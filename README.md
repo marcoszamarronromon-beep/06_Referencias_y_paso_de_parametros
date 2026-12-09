@@ -1,0 +1,1 @@
+En este ejercicio he trabajado con una clase Caja para entender cómo funcionan las referencias a objetos y el paso de parámetros. He probado a modificar el contenido de una caja, reasignar una referencia e incrementar una variable entera. También he comprobado qué ocurre al utilizar una referencia nula.
